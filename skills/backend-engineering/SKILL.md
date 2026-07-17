@@ -1,6 +1,6 @@
 ---
 name: backend-engineering
-description: Complete backend engineering playbook for Node.js APIs with PostgreSQL — API design, layered architecture, database safety, concurrency control, caching, background jobs, auth, and observability. Use this skill WHENEVER writing or reviewing backend/server-side code — creating endpoints, writing queries or migrations, designing schemas, building job queues, adding caching, handling concurrent writes, or calling external APIs. Also trigger on mentions of: slow queries, pagination, N+1, race conditions, locking, transactions, connection pools, rate limits, Redis, workers, or webhooks. Apply the Hard Rules below even when the user doesn't ask about performance or safety.
+description: "Complete backend engineering playbook for Node.js APIs with PostgreSQL — API design, layered architecture, database safety, concurrency control, caching, background jobs, auth, and observability. Use this skill WHENEVER writing or reviewing backend/server-side code — creating endpoints, writing queries or migrations, designing schemas, building job queues, adding caching, handling concurrent writes, or calling external APIs. Also trigger on mentions of slow queries, pagination, N+1, race conditions, locking, transactions, connection pools, rate limits, Redis, workers, or webhooks. Apply the Hard Rules below even when the user doesn't ask about performance or safety."
 ---
 
 # Backend Engineering
