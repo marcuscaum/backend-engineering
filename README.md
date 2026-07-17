@@ -14,7 +14,7 @@ This skill makes those first-class, non-negotiable rules, and merges the good pa
 ## Structure
 
 ```
-backend-engineering/
+skills/backend-engineering/
 ├── SKILL.md                       # 15 hard rules + pre-merge checklist + routing table
 └── references/
     ├── api-design.md              # REST, layering, validation, errors, auth, rate limiting, logging
@@ -40,7 +40,7 @@ Claude loads `SKILL.md` when backend work triggers, and pulls only the reference
 npx skills add <your-user>/backend-engineering
 ```
 
-Or copy `backend-engineering/` into your project's `.claude/skills/` directory.
+Or copy `skills/backend-engineering/` into your project's `.claude/skills/` directory.
 
 ## Credits
 
